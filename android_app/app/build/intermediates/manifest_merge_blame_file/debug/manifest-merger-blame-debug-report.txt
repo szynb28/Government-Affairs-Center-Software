@@ -1,0 +1,245 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.oceam.govapp"
+4    android:versionCode="2"
+5    android:versionName="1.0.2" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:3:5-67
+11-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:4:5-65
+12-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:4:22-62
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:5:5-77
+13-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:5:22-74
+14    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+14-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:6:5-83
+14-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:6:22-80
+15    <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
+16    <uses-feature
+16-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+17        android:name="android.hardware.camera"
+17-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:26:9-47
+18        android:required="false" />
+18-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:27:9-33
+19    <uses-feature
+19-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+20        android:name="android.hardware.camera.front"
+20-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+21        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+21-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+22    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+23    <uses-feature
+23-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+24        android:name="android.hardware.camera.autofocus"
+24-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+25        android:required="false" />
+25-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+26    <uses-feature
+26-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+27        android:name="android.hardware.camera.flash"
+27-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+28        android:required="false" />
+28-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+29    <uses-feature
+29-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+30        android:name="android.hardware.screen.landscape"
+30-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+31        android:required="false" />
+31-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+32    <uses-feature
+32-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+33        android:name="android.hardware.wifi"
+33-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+34        android:required="false" />
+34-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+35
+36    <permission
+36-->[androidx.core:core:1.9.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\b3329962f4aa65c16b5c26083ff650ae\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+37        android:name="com.oceam.govapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+37-->[androidx.core:core:1.9.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\b3329962f4aa65c16b5c26083ff650ae\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+38        android:protectionLevel="signature" />
+38-->[androidx.core:core:1.9.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\b3329962f4aa65c16b5c26083ff650ae\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+39
+40    <uses-permission android:name="com.oceam.govapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+40-->[androidx.core:core:1.9.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\b3329962f4aa65c16b5c26083ff650ae\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+40-->[androidx.core:core:1.9.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\b3329962f4aa65c16b5c26083ff650ae\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+41
+42    <application
+42-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:7:5-43:19
+43        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+43-->[androidx.core:core:1.9.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\b3329962f4aa65c16b5c26083ff650ae\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+44        android:debuggable="true"
+45        android:extractNativeLibs="false"
+46        android:icon="@drawable/ic_logo"
+46-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:9:9-41
+47        android:label="@string/app_name"
+47-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:8:9-41
+48        android:theme="@style/Theme.GovApp"
+48-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:11:9-44
+49        android:usesCleartextTraffic="true" >
+49-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:10:9-44
+50        <activity
+50-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:12:9-19:20
+51            android:name="com.example.govapp.MainActivity"
+51-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:13:13-59
+52            android:exported="true" >
+52-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:14:13-36
+53            <intent-filter>
+53-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:15:13-18:29
+54                <action android:name="android.intent.action.MAIN" />
+54-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:16:17-69
+54-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:16:25-66
+55
+56                <category android:name="android.intent.category.LAUNCHER" />
+56-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:17:17-77
+56-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:17:27-74
+57            </intent-filter>
+58        </activity>
+59        <activity android:name="com.example.govapp.LoginActivity" />
+59-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:20:9-51
+59-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:20:19-48
+60        <activity android:name="com.example.govapp.HomeActivity" />
+60-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:21:9-50
+60-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:21:19-47
+61        <activity android:name="com.example.govapp.WebViewActivity" />
+61-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:22:9-53
+61-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:22:19-50
+62        <activity android:name="com.example.govapp.AnnouncementDetailActivity" />
+62-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:23:9-64
+62-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:23:19-61
+63        <activity android:name="com.example.govapp.ProjectsActivity" />
+63-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:24:9-54
+63-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:24:19-51
+64        <activity android:name="com.example.govapp.ProjectDetailActivity" />
+64-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:25:9-59
+64-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:25:19-56
+65        <activity android:name="com.example.govapp.CalendarActivity" />
+65-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:26:9-54
+65-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:26:19-51
+66        <activity android:name="com.example.govapp.NotesActivity" />
+66-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:27:9-51
+66-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:27:19-48
+67        <activity android:name="com.example.govapp.NoteDetailActivity" />
+67-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:28:9-56
+67-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:28:19-53
+68
+69        <receiver
+69-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:29:9-33:20
+70            android:name="com.example.govapp.UpdateReceiver"
+70-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:29:19-49
+71            android:exported="false" >
+71-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:29:50-74
+72            <intent-filter>
+72-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:30:13-32:29
+73                <action android:name="android.intent.action.DOWNLOAD_COMPLETE" />
+73-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:31:17-82
+73-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:31:25-79
+74            </intent-filter>
+75        </receiver>
+76
+77        <provider
+78            android:name="androidx.core.content.FileProvider"
+78-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:35:13-62
+79            android:authorities="com.oceam.govapp.fileprovider"
+79-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:36:13-64
+80            android:exported="false"
+80-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:37:13-37
+81            android:grantUriPermissions="true" >
+81-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:38:13-47
+82            <meta-data
+82-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:39:13-41:54
+83                android:name="android.support.FILE_PROVIDER_PATHS"
+83-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:40:17-67
+84                android:resource="@xml/file_paths" />
+84-->D:\政务系统 2\android_app\app\src\main\AndroidManifest.xml:41:17-51
+85        </provider>
+86
+87        <activity
+87-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+88            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+88-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+89            android:clearTaskOnLaunch="true"
+89-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+90            android:screenOrientation="sensorLandscape"
+90-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+91            android:stateNotNeeded="true"
+91-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+92            android:theme="@style/zxing_CaptureTheme"
+92-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+93            android:windowSoftInputMode="stateAlwaysHidden" />
+93-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\7ce378fa0cf7795c49d200cb60e7a5fa\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+94
+95        <provider
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\bfb15ab6fd1793669e378f4db443685a\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+96            android:name="androidx.startup.InitializationProvider"
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\bfb15ab6fd1793669e378f4db443685a\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+97            android:authorities="com.oceam.govapp.androidx-startup"
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\bfb15ab6fd1793669e378f4db443685a\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+98            android:exported="false" >
+98-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\bfb15ab6fd1793669e378f4db443685a\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+99            <meta-data
+99-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\bfb15ab6fd1793669e378f4db443685a\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+100                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+100-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\bfb15ab6fd1793669e378f4db443685a\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+101                android:value="androidx.startup" />
+101-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\bfb15ab6fd1793669e378f4db443685a\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+102            <meta-data
+102-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\1809455332fe8a0709706312db7d59c7\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+103                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+103-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\1809455332fe8a0709706312db7d59c7\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+104                android:value="androidx.startup" />
+104-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\1809455332fe8a0709706312db7d59c7\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+105            <meta-data
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+106                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+107                android:value="androidx.startup" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+108        </provider>
+109
+110        <receiver
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+111            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+112            android:directBootAware="false"
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+113            android:enabled="true"
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+114            android:exported="true"
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+115            android:permission="android.permission.DUMP" >
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+117                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+120                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+123                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+126                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Administrator\.gradle\caches\9.0-milestone-1\transforms\6cd0a41eacece644b8d451017fc0f060\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+127            </intent-filter>
+128        </receiver>
+129    </application>
+130
+131</manifest>

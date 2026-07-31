@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_announcement_detail.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_announcement_detail.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_webview.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_webview.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/xml_file_paths.xml.flat",
+        "source": "com.example.govapp-main-35:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_item_common.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/item_common.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_ic_nav_note.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/ic_nav_note.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_notes.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_notes.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_dialog_create_calendar.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/dialog_create_calendar.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_login.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_splash.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_note_detail.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_note_detail.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_dialog_add_followup.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/dialog_add_followup.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_ic_nav_home.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/ic_nav_home.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/color_selector_nav_item.xml.flat",
+        "source": "com.example.govapp-main-35:/color/selector_nav_item.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_item_bg.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/item_bg.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_dialog_create_note.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/dialog_create_note.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_ic_nav_calendar.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/ic_nav_calendar.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_bg_app_background.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/bg_app_background.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_projects.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_projects.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_bg_input.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_bg_card.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_home.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_ic_nav_settings.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/ic_nav_settings.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_main.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_project_detail.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_project_detail.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_activity_calendar.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/activity_calendar.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_dialog_edit_collaborators.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/dialog_edit_collaborators.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/layout_dialog_create_project.xml.flat",
+        "source": "com.example.govapp-main-35:/layout/dialog_create_project.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_bg_glass.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/bg_glass.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_ic_nav_project.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/ic_nav_project.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_ic_logo.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.example.govapp-merged_res-33:/drawable_bg_button.xml.flat",
+        "source": "com.example.govapp-main-35:/drawable/bg_button.xml"
+    }
+]

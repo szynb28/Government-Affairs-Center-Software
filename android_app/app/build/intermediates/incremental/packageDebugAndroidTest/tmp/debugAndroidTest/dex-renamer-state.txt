@@ -1,0 +1,4 @@
+#Fri Feb 13 17:00:04 CST 2026
+base.0=D\:\\政务系统 2\\android_app\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

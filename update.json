@@ -1,0 +1,7 @@
+{
+  "version_code": 2,
+  "version_name": "1.0.1",
+  "apk_url": "https://zhengwu.gkcts.online/apk/GovAndroidApp-1.0.1.apk",
+  "changelog": "1) 修复接口跳转导致的HTML错误\n2) 优化登录与列表UI\n3) 增加启动自动检查更新",
+  "force": false
+}
